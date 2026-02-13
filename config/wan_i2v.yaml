@@ -1,0 +1,18 @@
+# Wan Image-to-Video configuration
+# Model: Wan-AI/Wan2.1-I2V-14B-480P-Diffusers
+
+pipeline: wan-i2v
+model_id: Wan-AI/Wan2.1-I2V-14B-480P-Diffusers
+
+# Generation parameters
+height: 480
+width: 832
+num_frames: 81           # ~5 seconds at 16 fps
+num_inference_steps: 50
+guidance_scale: 5.0
+fps: 16
+
+# Memory optimizations
+enable_cpu_offload: true
+enable_vae_tiling: true
+enable_vae_slicing: false

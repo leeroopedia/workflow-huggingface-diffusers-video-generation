@@ -1,0 +1,19 @@
+# CogVideoX Text-to-Video configuration
+# Model: THUDM/CogVideoX-5b (5B parameters)
+# Also available: THUDM/CogVideoX-2b (2B, lighter)
+
+pipeline: cogvideox
+model_id: THUDM/CogVideoX-5b
+
+# Generation parameters
+height: 480
+width: 720
+num_frames: 49           # ~6 seconds at 8 fps
+num_inference_steps: 50
+guidance_scale: 6.0
+fps: 8
+
+# Memory optimizations
+enable_cpu_offload: true
+enable_vae_tiling: true
+enable_vae_slicing: false

@@ -1,0 +1,19 @@
+# HunyuanVideo Text-to-Video configuration
+# Model: hunyuanvideo-community/HunyuanVideo
+# Produces 720p videos with 129 frames (~5 seconds at 24 fps)
+
+pipeline: hunyuan-video
+model_id: hunyuanvideo-community/HunyuanVideo
+
+# Generation parameters
+height: 720
+width: 1280
+num_frames: 129          # ~5 seconds at 24 fps
+num_inference_steps: 50
+guidance_scale: 6.0
+fps: 24
+
+# Memory optimizations (strongly recommended for this model)
+enable_cpu_offload: true
+enable_vae_tiling: true
+enable_vae_slicing: false
